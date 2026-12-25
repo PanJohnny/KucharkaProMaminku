@@ -404,7 +404,7 @@ function pluralize(n: number, type: string): string {
     // original list, only the current innerText of each li
     const originalList: string[] = [];
     ingredients?.querySelectorAll("li > label").forEach((li) => {
-        originalList.push(li.innerText);
+        originalList.push((li as HTMLElement).innerText);
     });
 
     function updateIngredients(multiplier: number) {
@@ -417,7 +417,6 @@ function pluralize(n: number, type: string): string {
             if (!originalText) {
                 return;
             }
-            console.log()
             const matches = originalText.match(/\d+/g);
             if (matches) {
                 let newText = originalText;
