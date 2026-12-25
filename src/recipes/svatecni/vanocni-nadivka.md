@@ -6,7 +6,7 @@ time: 50
 portions: 1
 portion_type: "bochník"
 image: ""
-ingredients: ["2 šalotky","3 červené cibule","20 g másla","128 g řapíkatého celeru","500 g uzeného masa","550 g jablek","260 g pečiva","4 vejce","brusinky dle chuti"]
+ingredients: ["2 šalotky","3 červené cibule","20 g másla","<del>128 g řapíkatého celeru</del> spíš ne","500 g uzeného masa","550 g jablek","260 g pečiva","4 vejce","brusinky dle chuti"]
 category: "slavíme"
 ---
 
@@ -14,3 +14,4 @@ category: "slavíme"
 2. V míse smíchejte nakrájené jablka, pečivo, vejce a brusinky. Přidejte orestovanou směs. A vmíchejte sníh z bílků.
 3. Dejte do zapékací mísy a pečte při 180 °C asi 40 minut.
     
+**Ideální k 9,5 pták**
